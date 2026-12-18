@@ -1,6 +1,13 @@
 # qr-redirect-noe-gugu
 
-Redirection du QR code. L'URL imprimée dans le QR ne change jamais ; seule la destination change.
+Un QR code fixe dont on choisit la destination. Le QR ne change jamais ; seule la destination change.
+
+![QR code](qr-code.png)
+
+* `qr-code.png` : pour partager ou imprimer en petit
+* `qr-code.svg` : pour imprimer en grand (vectoriel, reste net à toutes les tailles)
+
+⚠️ Pour que le QR reste valable pour toujours, ne jamais : renommer le repo, changer le pseudo GitHub `noejala`, désactiver GitHub Pages, repasser le repo en privé, ou le supprimer.
 
 * URL du QR : `https://noejala.github.io/qr-redirect-noe-gugu/`
 * Hébergement : GitHub Pages, redéploiement automatique à chaque push sur `main`
